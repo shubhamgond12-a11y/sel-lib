@@ -67,7 +67,7 @@
           "image": "https://www.selectionlibrary.com/webp/9.webp",
           "url": "https://www.selectionlibrary.com/",
           "telephone": "+919169340586",
-          "email": "gaaurav2@gmail.com",
+          "email": "selectionlibrary1@gmail.com",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "73C7+R29, Vivek Nagar",
@@ -251,23 +251,24 @@
 
     <header>
         <!-- Floating Pill Navbar -->
-        <nav id="navbar" class="fixed top-0 md:top-4 left-0 md:left-1/2 md:-translate-x-1/2 right-0 md:right-auto md:w-[96%] max-w-7xl z-40 py-4 px-6 lg:px-8 flex justify-between items-center transition-all duration-500 bg-[#162723]/75 backdrop-blur-md md:rounded-full border-b md:border border-white/10 shadow-[0_18px_45px_rgba(13,18,16,0.28)]" aria-label="Main Navigation">
-            <div class="flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)" tabindex="0" role="button" aria-label="Scroll to top">
+        <nav id="navbar" class="fixed top-0 md:top-4 left-0 md:left-1/2 md:-translate-x-1/2 right-0 md:right-auto md:w-[96%] max-w-7xl z-40 py-4 px-6 lg:px-8 flex justify-between items-center transition-all duration-500 bg-[#fffaf5]/90 backdrop-blur-md md:rounded-full border-b md:border border-white/80 shadow-[0_16px_45px_rgba(55,43,83,0.13)]" aria-label="Main Navigation">
+            <div class="flex items-center gap-3 cursor-pointer" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" tabindex="0" role="button" aria-label="Scroll to top" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.scrollTo({top:0,behavior:'smooth'});}">
                 <img src="logo.webp" alt="Selection Library Logo" width="40" height="40" decoding="async" class="w-10 h-10 object-contain transition-transform hover:scale-105" onerror="this.outerHTML='<div class=\'w-10 h-10 bg-brand rounded-lg flex items-center justify-center font-bold text-white text-lg shadow-lg shadow-brand/20 transition-transform hover:scale-105\'>SL</div>'">
-                <span class="font-bold text-white text-xl tracking-tight">Selection Library</span>
+                <span class="font-bold text-[#24202b] text-xl tracking-tight">Selection Library</span>
             </div>
             
-            <div class="hidden lg:flex items-center gap-5 text-sm font-medium text-gray-100">
-                <a href="#home" class="hover:text-brand transition-colors">Home</a>
-                <a href="#features" class="hover:text-brand transition-colors">Space</a>
-                <a href="#gallery" class="hover:text-brand transition-colors">Gallery</a>
-                <a href="#recognition" class="hover:text-brand transition-colors">Achievements</a>
-                <a href="#testimonials" class="hover:text-brand transition-colors">Students</a>
-                <a href="#google-reviews" class="hover:text-brand transition-colors">Reviews</a>
-                <a href="#contact" class="rounded-full bg-brand px-5 py-2.5 font-semibold text-white shadow-md shadow-brand/20 transition-colors hover:bg-brand-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-light">Contact</a>
+            <div class="hidden lg:flex items-center gap-5 text-sm font-medium text-[#716b7a]">
+                <a href="#home" class="hover:text-[#7667d9] transition-colors">Home</a>
+                <a href="#features" class="hover:text-[#7667d9] transition-colors">Space</a>
+                <a href="#gallery" class="hover:text-[#7667d9] transition-colors">Gallery</a>
+                <a href="#recognition" class="hover:text-[#7667d9] transition-colors">Achievements</a>
+                <a href="#testimonials" class="hover:text-[#7667d9] transition-colors">Students</a>
+                <a href="#google-reviews" class="hover:text-[#7667d9] transition-colors">Reviews</a>
+                <a href="#location" class="hover:text-[#7667d9] transition-colors">Location</a>
+                <a href="#contact" class="rounded-full bg-[#7667d9] px-5 py-2.5 font-semibold text-white shadow-md transition-colors hover:brightness-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7667d9]">Contact</a>
             </div>
             <!-- Mobile Menu Trigger Button -->
-            <button id="mobile-menu-btn" class="lg:hidden text-white p-2 hover:bg-white/20 rounded-lg transition-colors focus:outline-none" aria-label="Open Mobile Menu" aria-expanded="false" aria-controls="mobile-menu">
+            <button id="mobile-menu-btn" class="lg:hidden text-[#24202b] p-2 hover:bg-black/5 rounded-lg transition-colors focus:outline-none" aria-label="Open Mobile Menu" aria-expanded="false" aria-controls="mobile-menu">
                 <i data-lucide="menu" class="w-6 h-6" aria-hidden="true"></i>
             </button>
         </nav>
@@ -294,6 +295,7 @@
                     <a href="#recognition" class="mobile-nav-link text-lg font-semibold text-oasis-ink hover:text-brand transition-colors">Achievements</a>
                     <a href="#testimonials" class="mobile-nav-link text-lg font-semibold text-oasis-ink hover:text-brand transition-colors">Students</a>
                     <a href="#google-reviews" class="mobile-nav-link text-lg font-semibold text-oasis-ink hover:text-brand transition-colors">Reviews</a>
+                    <a href="#location" class="mobile-nav-link text-lg font-semibold text-oasis-ink hover:text-brand transition-colors">Location</a>
                     <a href="#contact" class="mobile-nav-link rounded-xl bg-brand px-5 py-3 text-center text-lg font-bold text-white hover:bg-brand-dark transition-colors">Contact Us</a>
                 </div>
                 <div class="border-t border-gray-200 pt-4 pb-2 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-slate-500">
@@ -596,9 +598,254 @@
 
                 <div class="relative w-full overflow-hidden py-4" data-aos="fade-up">
 
-                    <div class="flex w-max gap-6 md:gap-8 animate-marquee hover:[animation-play-state:paused] py-8 cursor-grab" style="animation-duration: 50s;">
+                    <div class="flex w-max gap-6 md:gap-8 animate-marquee hover:[animation-play-state:paused] py-8 cursor-grab" style="animation-duration: 90s;">
                         
                         <div class="flex gap-6 md:gap-8 items-start">
+                              
+                            <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                               <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                               <img src="selstu/AnandKrishna.webp" alt="Anand Krishna" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                               </div>
+                               <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Anand Krishna</h3>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP lekhpal 2025,</p>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">KVS PRT (Primary Teacher)</p>
+                             </article>
+                             
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                               <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                               <img src="selstu/RanjeetKumar.webp" alt="Ranjeet Kumar" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                               </div>
+                               <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Ranjeet Kumar</h3>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Constable 2025</p>
+                             </article>
+                             
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl flex items-center justify-center mb-4 md:mb-5 shadow-sm border-4 border-white bg-gradient-to-tr from-brand to-cyan-500 group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                    <span class="text-white font-bold text-2xl md:text-3xl tracking-wide select-none">RG</span>
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Ritesh Gupta</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Constable 2025</p>
+                             </article>
+                             
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                               <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                               <img src="selstu/kumari shilpa.webp" alt="Kumari Shilpa" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                               </div>
+                               <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Kumari Shilpa</h3>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Constable 2025</p>
+                             </article>
+                             
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                               <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                               <img src="selstu/madhav singh.webp" alt="Madhav Singh" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                               </div>
+                               <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Madhav Singh</h3>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Constable 2025</p>
+                             </article>
+                             
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                               <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                               <img src="selstu/Anuj Tiwari.webp" alt="Anuj Tiwari" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                               </div>
+                               <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Anuj Tiwari</h3>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Homeguard Examination 2025,</p>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">Railway Group 1</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                               <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                               <img src="selstu/Amrendra kumar.webp" alt="Amrendra kumar" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                               </div>
+                               <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Amrendra kumar</h3>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Homeguard Examination 2025</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl flex items-center justify-center mb-4 md:mb-5 shadow-sm border-4 border-white bg-gradient-to-tr from-brand to-cyan-500 group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                    <span class="text-white font-bold text-2xl md:text-3xl tracking-wide select-none">KT</span>
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Kartikey Tiwari</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Homeguard Examination 2025</p>
+                             </article>
+                             
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                               <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                               <img src="selstu/mohd. Irfan.webp" alt="Mohd. Irfan" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                               </div>
+                               <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Mohd. Irfan</h3>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Homeguard Examination 2025</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/Vivek yadav.webp" alt="Vivek yadav" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Vivek yadav</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Homeguard Examination 2025</p>
+                             </article>
+                             
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                               <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                               <img src="selstu/abhishekgupta.webp" alt="Abhishek Gupta" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                               </div>
+                               <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Abhishek Gupta</h3>
+                               <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">Divisional Accountant, CAG 2023</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/akritipanday.webp" alt="Akriti Panday" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Akriti Panday</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">CSA, Indian Bank</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/adityasingh.webp" alt="Aditya Singh" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Aditya Singh</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UGC, NET(LAW) 2025</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/aryangupta.webp" alt="Aryan Gupta" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Aryan Gupta</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">99.5%, J.E.E. 2025</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/anuragsharma.webp" alt="Anurag Sharma" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Anurag Sharma</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">Loco pilot, R.R.B. ALP 2024 </p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/riyasrivastava.webp" alt="Riya Srivastava" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Riya Srivastava</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">J.E. UP Metro 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/vaibhavshekar.webp" alt="Vaibhav Shekar Shrivastava" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Vaibhav Shekar Shrivastava</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">Allahabad highcourt 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/mohitmishra.webp" alt="Mohit Mishra" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Mohit Mishra</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">98.5% J.E.E. 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl flex items-center justify-center mb-4 md:mb-5 shadow-sm border-4 border-white bg-gradient-to-tr from-brand to-cyan-500 group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                    <span class="text-white font-bold text-2xl md:text-3xl tracking-wide select-none">AS</span>
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Ashish Singh</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">Primary Teacher, Bihar Govt 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl flex items-center justify-center mb-4 md:mb-5 shadow-sm border-4 border-white bg-gradient-to-tr from-oasis-emerald to-teal-600 group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                    <span class="text-white font-bold text-2xl md:text-3xl tracking-wide select-none">AT</span>
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Ashish Tiwari</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">TGT Teacher 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/mahimakasaudhan.webp" alt="Mahima Kasaudhan" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Mahima Kasaudhan</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">Primary Teacher, Bihar Govt. 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                              <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/shehnumabano.webp" alt="Shehnuma Bano" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Shehnuma Bano</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">Primary Teacher, Bihar Govt. 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/sumanmishra.webp" alt="Suman Mishra" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Suman Mishra</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">TGT teacher, Bihar Govt. 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/upasnadubey.webp" alt="Upasna Dubey" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Upasna Dubey</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">TGT teacher, Bihar Govt. 2024</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl flex items-center justify-center mb-4 md:mb-5 shadow-sm border-4 border-white bg-gradient-to-tr from-rose-500 to-pink-500 group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                    <span class="text-white font-bold text-2xl md:text-3xl tracking-wide select-none">SS</span>
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Sakshi Shrivastava</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">VDO</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/vikashyadav.webp" alt="Vikash Yadav" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Vikash Yadav</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Res. 2023 </p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/ashutoshmishra.webp" alt="Ashutosh Mishra" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Ashutosh Mishra</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Res. 2023</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/abhishekyadav.webp" alt="Abhishek Yadav" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Abhishek Yadav</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Res. 2023</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/shivamtiwari.webp" alt="Shivam Tiwari" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Shivam Tiwari</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Res. 2023</p>
+                             </article>
+
+                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
+                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
+                                <img src="selstu/divyayadav.webp" alt="Divya Yadav" width="150" height="150" loading="lazy" decoding="async" class="w-full h-full object-cover">
+                                </div>
+                                <h3 class="font-bold text-slate-800 text-[15px] md:text-[17px] text-center leading-tight mb-1 md:mb-1.5">Divya Yadav</h3>
+                                <p class="text-[12px] md:text-[13px] font-medium text-slate-600 text-center leading-snug px-1">UP Police Res. 2023</p>
+                             </article>
+                        </div>
+                    </div>
+                        <div class="flex gap-6 md:gap-8 items-start" aria-hidden="true">
                               
                             <article class="flex flex-col items-center justify-start w-[140px] md:w-[180px] shrink-0 group">
                                <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl overflow-hidden mb-4 md:mb-5 shadow-sm border-4 border-white bg-white group-hover:shadow-lg transition-all duration-300 group-hover:-translate-y-1">
@@ -1154,7 +1401,7 @@
                                     <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm" aria-hidden="true"><i data-lucide="phone-call" class="w-4 h-4 text-slate-400"></i></div>
                                     <span class="font-bold text-lg">9169340586</span>
                                 </a>
-                                <a href="mailto:gaaurav2@gmail.com" class="flex items-center gap-3 text-slate-600 hover:text-brand-dark transition-colors">
+                                <a href="mailto:selectionlibrary1@gmail.com" class="flex items-center gap-3 text-slate-600 hover:text-brand-dark transition-colors">
                                     <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-sm" aria-hidden="true"><i data-lucide="mail" class="w-4 h-4 text-slate-400"></i></div>
                                     <span>selectionlibrary1@gmail.com</span>
                                 </a>
@@ -1247,7 +1494,7 @@
                             <div class="p-2 bg-white/10 rounded-lg" aria-hidden="true"><i data-lucide="phone" class="w-4 h-4 text-brand-light"></i></div>
                             9169340586
                         </a>
-                        <a href="mailto:gaaurav2@gmail.com" class="flex items-center gap-3 hover:text-brand transition-colors">
+                        <a href="mailto:selectionlibrary1@gmail.com" class="flex items-center gap-3 hover:text-brand transition-colors">
                             <div class="p-2 bg-white/10 rounded-lg" aria-hidden="true"><i data-lucide="mail" class="w-4 h-4 text-brand-light"></i></div>
                             selectionlibrary1@gmail.com
                         </a>
@@ -1336,43 +1583,54 @@
         // Init Lucide
         lucide.createIcons();
 
-        // Init AOS Animations
-        AOS.init({
-            once: true,
-            offset: 100,
-            duration: 800,
-            easing: 'ease-out-cubic',
-        });
+        // Init AOS Animations (respect reduced-motion preference)
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!prefersReducedMotion) {
+            AOS.init({
+                once: true,
+                offset: 100,
+                duration: 800,
+                easing: 'ease-out-cubic',
+            });
+        }
 
-        // Dynamic Navbar Glassmorphism on Scroll
+        // Navbar style on scroll
         const navbar = document.getElementById('navbar');
         window.addEventListener('scroll', () => {
             if (window.scrollY > 50) {
-                navbar.classList.add('glass-nav', 'md:border-transparent', 'shadow-xl');
-                navbar.classList.remove('bg-black/40', 'border-white/10', 'shadow-lg');
+                navbar.classList.add('shadow-2xl');
+                navbar.style.backgroundColor = 'rgba(255, 250, 245, 0.98)';
             } else {
-                navbar.classList.remove('glass-nav', 'md:border-transparent', 'shadow-xl');
-                navbar.classList.add('bg-black/40', 'border-white/10', 'shadow-lg');
+                navbar.classList.remove('shadow-2xl');
+                navbar.style.backgroundColor = '';
             }
         });
 
-        // Image Modal Logic for Selected students
+        // Image Modal Logic for gallery/students
         const imageModal = document.getElementById('imageModal');
         const modalImage = document.getElementById('modalImage');
         const imageModalCaption = document.getElementById('imageModalCaption');
+
+        function syncBodyScrollLock() {
+            const modalOpen = imageModal.classList.contains('show');
+            const studentsOpen = !document.getElementById('studentsModal').classList.contains('hidden');
+            const toastOpen = document.getElementById('successToast').classList.contains('is-visible');
+            const menuOpen = !document.getElementById('mobile-menu').classList.contains('hidden');
+            document.body.style.overflow = (modalOpen || studentsOpen || toastOpen || menuOpen) ? 'hidden' : '';
+        }
 
         function openImageModal(imgSrc, altText = 'Enlarged view', caption = '') {
             modalImage.src = imgSrc;
             modalImage.alt = altText;
             imageModalCaption.textContent = caption;
             imageModal.classList.add('show');
-            document.body.style.overflow = 'hidden';
+            syncBodyScrollLock();
         }
 
         function closeImageModal() {
             imageModal.classList.remove('show');
             setTimeout(() => { modalImage.src = ''; imageModalCaption.textContent = ''; }, 300);
-            document.body.style.overflow = '';
+            syncBodyScrollLock();
         }
 
         // Make gallery photos consistent, captioned, and usable by mouse or keyboard.
@@ -1431,7 +1689,7 @@
         function openStudentsModal() {
             populateStudentsGrid();
             studentsModal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
+            syncBodyScrollLock();
             
             setTimeout(() => {
                 studentsModal.classList.remove('opacity-0');
@@ -1447,7 +1705,7 @@
             
             setTimeout(() => {
                 studentsModal.classList.add('hidden');
-                document.body.style.overflow = '';
+                syncBodyScrollLock();
             }, 300);
         }
 
@@ -1490,40 +1748,14 @@
             });
             successToast.classList.add('is-visible');
             successToast.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden';
+            syncBodyScrollLock();
         }
 
         function closeRecentStudentsPopup() {
             sessionStorage.setItem('successToastDismissed', 'true');
             successToast.classList.remove('is-visible');
             successToast.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
-        }
-
-        function showRecentStudent() {
-            if (!recentStudentCards.length || sessionStorage.getItem('successToastDismissed') === 'true') return;
-            const student = recentStudentCards[recentStudentIndex];
-            const name = student.querySelector('h3')?.textContent.trim();
-            const achievement = Array.from(student.querySelectorAll('p')).map((item) => item.textContent.trim()).filter(Boolean).join(' · ');
-            const photo = student.querySelector('img');
-
-            document.getElementById('successToastName').textContent = name || 'Our student';
-            document.getElementById('successToastAchievement').textContent = achievement;
-            successToastPhoto.replaceChildren();
-            if (photo) {
-                const image = document.createElement('img');
-                image.src = photo.getAttribute('src');
-                image.alt = '';
-                image.className = 'h-full w-full object-cover';
-                successToastPhoto.appendChild(image);
-            } else {
-                successToastPhoto.textContent = (name || 'S').split(/\s+/).map((part) => part[0]).slice(0, 2).join('').toUpperCase();
-            }
-
-            successToast.classList.add('is-visible');
-            recentStudentIndex = (recentStudentIndex + 1) % recentStudentCards.length;
-            window.clearTimeout(successToastTimer);
-            successToastTimer = window.setTimeout(() => successToast.classList.remove('is-visible'), 6500);
+            syncBodyScrollLock();
         }
 
         if (recentStudentCards.length && !sessionStorage.getItem('successToastDismissed')) {
@@ -1548,6 +1780,7 @@
         function openMenu() {
             mobileMenuBtn.setAttribute('aria-expanded', 'true');
             mobileMenu.classList.remove('hidden');
+            syncBodyScrollLock();
             setTimeout(() => {
                 mobileMenuContainer.classList.remove('-translate-y-full');
                 mobileMenuContainer.classList.add('translate-y-0');
@@ -1560,6 +1793,7 @@
             mobileMenuContainer.classList.add('-translate-y-full');
             setTimeout(() => {
                 mobileMenu.classList.add('hidden');
+                syncBodyScrollLock();
             }, 300);
         }
 
